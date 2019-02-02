@@ -1,2 +1,2 @@
 # Beschreibung
-Die Objekte **_AbstractLoaderBase_** und **_ComponentLoader_** ermöglichen den Aufbau und die Verwaltung der initialisierten abstrakten Komponenten **_AbstractComponent_**.
+Die Objekte **_AbstractLoaderBase_** und **_ComponentLoader_** enthalten alle Funtionen um die initialisierten abstrakten Komponenten **_AbstractComponent_** zu verwalten.
