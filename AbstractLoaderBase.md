@@ -35,7 +35,7 @@ Mit dieser abstrakten Klasse werden alle benötigten Funktionen zur Verfügung g
 
 <code>public virtual bool SetClassRegistry()</code>
 
-####Die Kultur (neu) setzen
+#### Die Culture (neu) setzen
 
 <code>public virtual bool SetCulture(</code>
 
