@@ -3,13 +3,18 @@
 
 Mit dieser abstrakten Klasse werden alle benötigten Funktionen zur Verfügung gestellt die benötigt werden das Ganze zum fliegen zu kriegen. 
 
+Diesen Key nicht überschreiben - fake Key, nutzt der Initialisierung
 <code>const string Key = AbstractComponent.Key</code>
 
+Fake Key, nutzt der Initialisierung
 <code>public string ApplicationKey => Key</code>
 
+Aktueller Pfad - Achtung, Überschreiben bedeutet die .DLL liegt an einem anderen Ort 
 <code>public string AssemblyPath { get; set; }</code>
 
+Beim init zu setzen
 <code>public string ConsoleCulture { get; set; }</code>
+
 
 <code>public ComponentLoader ComponentLoader { get; set; }</code>
 
