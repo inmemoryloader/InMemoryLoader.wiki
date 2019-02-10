@@ -3,54 +3,54 @@
 
 Mit dieser abstrakten Klasse werden alle benötigten Funktionen zur Verfügung gestellt die benötigt werden das Ganze zum fliegen zu kriegen. 
 
-Diesen Key nicht überschreiben - fake Key, nutzt der Initialisierung
+#### Diesen Key nicht überschreiben - fake Key, nutzt der Initialisierung
 
 <code>const string Key = AbstractComponent.Key</code>
 
-Fake Key, nutzt der Initialisierung
+#### Fake Key, nutzt der Initialisierung
 
 <code>public string ApplicationKey => Key</code>
 
-Aktueller Pfad - Achtung, Überschreiben bedeutet die .DLL liegt an einem anderen Ort
+#### Aktueller Pfad - Achtung, Überschreiben bedeutet die .DLL liegt an einem anderen Ort
 
 <code>public string AssemblyPath { get; set; }</code>
 
-Beim init zu setzen
+#### Beim init zu setzen
 
 <code>public string ConsoleCulture { get; set; }</code>
 
-Erstellt und Verwaltet die Komponenten
+#### Erstellt und Verwaltet die Komponenten
 
 <code>public ComponentLoader ComponentLoader { get; set; }</code>
 
-Gibt den aktuellen Pfad zurück
+#### Gibt den aktuellen Pfad zurück
 
 <code>public virtual string GetAssemblyPath()</code>
 
-Alles initialisieren, eine neue Instanz vom Typ InMemoryloader erzeugen
+#### Alles initialisieren, eine neue Instanz vom Typ InMemoryloader erzeugen
 
 <code>public virtual bool SetInMemoryLoader()</code>
 
-Die Registry zurück setzen
+#### Die Registry (zurück) setzen
 
 <code>public virtual bool SetClassRegistry()</code>
 
-Die Kultur neu setzen
+####Die Kultur (neu) setzen
 
 <code>public virtual bool SetCulture(</code>
 
-Eine Methode asynchron feuern
+#### Eine Methode asynchron feuern
 
 <code>public dynamic InvokeMethodAsync(IDynamicClassInfo classInfo, string paramObject, object[] paramArgs)</code>
 
-Eine Methode synchron feuern
+#### Eine Methode synchron feuern
 
 <code>public dynamic InvokeMethod(IDynamicClassInfo classInfo, string paramObject, object[] paramArgs</code>
 
-Eine Komponente asynchron initialisieren
+#### Eine Komponente asynchron initialisieren
 
 <code>public dynamic InitComponentAsync(IDynamicClassSetup classSetup, object[] paramArgs</code>
 
-Eine Komponente synchron initialisieren
+#### Eine Komponente synchron initialisieren
 
 <code>public dynamic InitComponent(IDynamicClassSetup classSetup, object[] paramArgs)</code>
