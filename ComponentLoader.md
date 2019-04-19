@@ -1,8 +1,14 @@
 # Beschreibung
 
+#### Private Collection die alle registrierten Komponenten enthällt. 
+
 <code>IDictionary<IDynamicClassSetup, IDynamicClassInfo> ComponentRegistry { get; set; }</code>
 
+#### Die singleton Instanz der Komponente "InMemoryLoader"
+
 <code>static ComponentLoader Instance { get; }</code>
+
+#### Wurde die Registry initialisiert?
 
 <code>bool InitClassRegistry()</code>
 
