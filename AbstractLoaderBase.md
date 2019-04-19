@@ -1,7 +1,7 @@
 # Beschreibung 
 [Credits to stackoverflow](https://stackoverflow.com/search?q=c%23+dynamic+load+dll) 
 
-Diese abstrakte Klasse beinhaltet alles um einer Anwendung das Fliegen beizubringen. 
+Diese abstrakte Klasse beinhaltet alles um einer Anwendung das Fliegen beizubringen. Sie wird als Basisklasse verwendet und kann 1:1 verwendet werden. Beispiele hierzu findet Ihr im Packet "InMemoryLoaderCommon : AbstractCommonBase".
 
 ***
 
